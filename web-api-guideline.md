@@ -4,7 +4,7 @@
 ---
 * **Pragmatic REST** style
 
- Domain 
+## Domain 
 ---
 * **api.domain.net** for API
 
@@ -14,9 +14,8 @@
 | api.domain.net| Product ENV for API |
 | dev.api.domain.net| Dev ENV for API |
 | test.api.domain.net| Test ENV for API |
-|
 
- Base URLs 
+ ##Base URLs 
 ---
 * Only **nouns** in base URLs
  ** Keep verbs out of base URLs
@@ -167,3 +166,4 @@ GET /v1/dogs?color=red&state=running&location=park
     }
 }
 ```
+***
