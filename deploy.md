@@ -5,6 +5,9 @@
      * 项目 URL
      * 监控URL
    * 准备好后，运维团队关闭 issue，并通知 issue 的提交人
+
+***
+
 ## 1. 版本库设置
 * 点击当前版本库的Settings，选择Deploy keys，然后让Deploy keys release@xx.com Enable（注意这个Deploy keys已经添加，如果看不到，让root用户Enable）
 * 点击当前版本库的Settings，选择Web hooks,
