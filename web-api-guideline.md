@@ -57,26 +57,26 @@ Content-Type: application/json
 
 
 * **Two base URLs** per resource
- * One for the resource collection
+  * One for the resource collection
 ```
 /v1/dogs
 ```
- * Count of the collection
+  * Count of the collection
 ```
 /v1/dogs/count
 ```
- * Another for the special resources
-  *  A single resource
+  * Another for the special resources
+    *  A single resource
 ```
 /v1/dogs/1234
 ```
-    * Some spacial resources
+    *  Some spacial resources
 ```
 /v1/dogs/1234,5678,1357
 ```
 
 * Better URL depth: **/resource/identifier/resource**
- * Example:
+  * Example:
 ```
 /v1/owners/123/dogs
 /v1/owners/123/dogs/1234
@@ -85,13 +85,13 @@ Content-Type: application/json
  Query 
 ---
 * Sweep complexity under the **'?'**
- * Example:
+  * Example:
 ```
 GET /v1/dogs?color=red&state=running&location=park
 ```
 
 * Fields in a **comma delimited list** for partial query
- * Example:
+  * Example:
 ```
 /v1/dogs?fields=name,color,location
 ```
@@ -107,14 +107,14 @@ GET /v1/dogs?color=red&state=running&location=park
 * **q** for search
 
 * **under bar** as separator in one parameter
- * Example:
+  * Example:
 ```
 ?suppress_response_codes=true
 ```
 
 * The following parameters MUST always transferred by **POST**
- *  **Password**, and should be encrypted.
- *  **Token**
+  *  **Password**, and should be encrypted.
+  *  **Token**
 
  Operation 
 ---
@@ -144,7 +144,7 @@ GET /v1/dogs?color=red&state=running&location=park
 | 500 | Server Error 
 
 * **JSON** as default data format
-** **lowCamelCase** for attributes
+  * **lowCamelCase** for attributes
 ```
 {
 "createdAt": 1320296464,
@@ -153,10 +153,10 @@ GET /v1/dogs?color=red&state=running&location=park
 ```
 
 * Response code format
- ** **errorCode** (MUST)
- ** **errorMessage** (MUST)
- ** **data** (MUST)
- ** Example with JSON format:
+  * **errorCode** (MUST)
+  * **errorMessage** (MUST)
+  * **data** (MUST)
+  * Example with JSON format:
 ```
 {
     "errorCode": 0,
@@ -168,4 +168,3 @@ GET /v1/dogs?color=red&state=running&location=park
     }
 }
 ```
-***
