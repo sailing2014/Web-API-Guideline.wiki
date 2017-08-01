@@ -61,22 +61,22 @@ Content-Type: application/json
 ```
 /v1/dogs
 ```
-  * Count of the collection
+* * Count of the collection
 ```
 /v1/dogs/count
 ```
-  * Another for the special resources
-    *  A single resource
+* * Another for the special resources
+* * *  A single resource
 ```
 /v1/dogs/1234
 ```
-    *  Some spacial resources
+* * * Some spacial resources
 ```
 /v1/dogs/1234,5678,1357
 ```
 
-* Better URL depth: **/resource/identifier/resource**
-  * Example:
+*  Better URL depth: **/resource/identifier/resource**
+   *  Example:
 ```
 /v1/owners/123/dogs
 /v1/owners/123/dogs/1234
