@@ -49,24 +49,42 @@
   * 用于对 Document 进行索引和查询
   * 通过 Javascript 编写运行代码
   * 在何时被执行？
-
-
-### Comparing with RDMS
----
-
 ### Other Features
 ---
-
-
 * Rebalancing
 * Failover
 
+### Example
+--- 
+* Service
+  * Whole year - Invariable time: 12 Hours
+* Portal
+  * Page Response Time (second)
 
+| Runtime | 200 Parallel | 1000 Parallel 
+|--|--|--|
+| Max | < 3 | < 3 | 
+| Max(Internal) | < 1.5 | < 3 | 
+| Mean | < 1 | < 1 | 
 
-### Modeling Documents
----
+* External Services API
+  * Response Time (second)
 
-### Finding Data with Views
----
+| Runtime | 200 Parallel | 1000 Parallel 
+|--|--|--|
+| Max | < 3 | < 3 | 
+| Max(Internal) | < 1 | < 1 | 
+| Mean | < 0.1 | < 0.1 | 
 
-### Storing Data
+* Search API
+  * Max Supported QPS : 300 (response time < 1)
+  * Success Rate
+    * Average : 99% (99.9%)
+  * Result number (internal)
+    * Average : more than 5500000
+    * Have result : 95%
+    * Response Time (second) < 3
+  * Average : 0.3 (0.1)
+    * < 0.1 : 78.6% (80%)
+    * < 1 : 98.7% (99%)
+    * < 3 : 99.88% (99.99%)
