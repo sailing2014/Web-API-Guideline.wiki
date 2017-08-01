@@ -8,14 +8,15 @@
 ---
 * **api.domain.net** for API
 
-|---|---|
+
 | Domain  |  Means  |
+|---|---|
 | domain.com| main domain |
 | api.domain.net| Product ENV for API |
 | dev.api.domain.net| Dev ENV for API |
 | test.api.domain.net| Test ENV for API |
 
- ##Base URLs 
+## Base URLs 
 ---
 * Only **nouns** in base URLs
  ** Keep verbs out of base URLs
@@ -33,24 +34,26 @@
 ```
 /v1/dogs
 ```
- *** Optionally, the detail of version can be put in the header
+ *  Optionally, the detail of version can be put in the header
 ```
 dogs/1.2.1
 Content-Type: application/json
 ```
 * Just use **n** rather than n.m (such as 1.0)
 
-|
+| Case| Example|
+|---|---|
 | Good | /v1     
 | Bad   |  /v1.0 
-|
+
 
 * **Intuitive plural and concrete names** rather than singular and abstract names.
 
-|
+| Case| Example|
+|---|---|
 | Good | /dogs, /cats |  Intuitive plural and concrete 
 | Bad | /animal, /pet | Singular and abstract 
-|
+
 
 * **Two base URLs** per resource
  ** One for the resource collection
@@ -116,13 +119,12 @@ GET /v1/dogs?color=red&state=running&location=park
 ---
 * Use HTTP methods to operate on the resource
 
-|
 |  Resource  |  POST  |  GET  |  PUT | DELETE 
+|---|---|---|--|---|
 | Means         | Create | Read | Update | Delete 
 | /v1/dogs           | Create a new dog | List all of dogs | Bulk update dogs | Delete all dogs 
 | /v1/dogs/1234  | Error | Get the dog with id 1234 | If exists update dog 1234, if not, error | Delete dog 1234 
 | /v1/dogs/1234,5678 | Error | Get the dogs 1234 and 5678 | If exists update, if not, error | Delete dog 1234 and 5678 
-|
 
  Authentication 
 ---
@@ -132,14 +134,13 @@ GET /v1/dogs?color=red&state=running&location=park
 ---
 * Use HTTP status codes
 
-|
 |  HTTP Status Code  |  Means 
+|---|---|
 | 200 | Request successful 
 | 400 | Parameter Error 
 | 401 | Permission Denied 
 | 404 | Not Found 
 | 500 | Server Error 
-|
 
 * **JSON** as default data format
 ** **lowCamelCase** for attributes
