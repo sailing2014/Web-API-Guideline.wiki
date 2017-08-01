@@ -79,8 +79,7 @@ V-2.0.0.1 | developing | 系统主功能更新，第一次开发环境发布，�
         * 对应的 tag
         * 此版本主要的功能点
         * 及时打 tag
-        * 关闭 Milestone
-    * [如何发布系统] (https://git.dev.qiwo.co/devops/Deployment/wikis/how-to-use-deployment-system)
+        * 关闭 Milestone    
 
 6. 其他注意事项
   * 部署/升级，必须经过测试，写明简单的步骤文档，交由部署人员；尤其是测试这一环节，经常是容易遗漏的
