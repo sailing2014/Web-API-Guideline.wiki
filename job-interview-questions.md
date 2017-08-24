@@ -1,11 +1,11 @@
 # points
-* database
+* Database
   *  mysql,mongodb
 
-* cache
+* Cache
   *  redis,memcache
 
-* frame
+* Frame
   * laravel,yii
 
 * composer
