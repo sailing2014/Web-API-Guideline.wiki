@@ -8,17 +8,17 @@
 * Frame
   * laravel,yii
 
-* composer
+* Composer
 
-* http proxy
+* Http proxy
   * nginx
 
-* queue
+* Queue
   * rabbitmq
 
-* php extension
+* PHP extension
 
 * TCP/IP
 
-* algorithm
+* Algorithm
   * sort,search,tree
