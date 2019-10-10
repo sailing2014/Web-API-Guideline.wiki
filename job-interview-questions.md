@@ -16,9 +16,14 @@
 * Queue
   * rabbitmq
 
+* Basic linux command
+
 * PHP extension
 
 * TCP/IP
 
 * Algorithm
   * sort,search,tree
+
+* Source
+  * php,mysql,nginx,linux
